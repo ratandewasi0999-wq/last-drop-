@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ratandewasi0999-wq.github.io/last-drop-/sitemap.xml
